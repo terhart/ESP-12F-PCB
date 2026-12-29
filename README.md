@@ -30,31 +30,19 @@ Here's how to do that:
    `wifi.moduleType=esp8266`
 
    Leave all other lines in `board.txt` unchanged.
-
 4. Save `board.txt` in the `\sys` folder.
-
 5. Go to the `\firmware` folder on the SD card and look for a file named `WiFiModule_esp8266.bin`.
-
    If the file is already there, leave it as it is. If it isn't, download it from the [TeamGloomy website](https://teamgloomy.github.io/) and copy it to the `\firmware` folder on the SD card.
-
    Make sure you download the correct file!
-
 6. Reinsert the SD card into the slot on the SKR3.
-
 7. Connect your 3D printer to your computer using a USB cable.
-
 8. You now need a terminal program to communicate with your printer. You can use any terminal program; Tera Term is a good choice ([Tera Term website](https://teratermproject.github.io/index-en.html)).
-
 9. Set up a terminal connection to your 3D printer. Test the connection by sending the `M115` command. This should return the version number of your RepRapFirmware installation.
-
 10. Now send the following command:
-
     `M997 S1`
 
     If everything is configured correctly, the SKR3 should start transferring the ESP firmware to the ESP-12X module. The terminal will show the progress of the transfer.
-
 11. After the firmware has been updated, you need to configure the WiFi connection and IP address. I strongly recommend using a static IP address.
-
     To do this, follow these steps:
 
     **a.** Put the WiFi module into idle mode:
