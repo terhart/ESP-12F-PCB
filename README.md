@@ -35,7 +35,7 @@ Here's how to do that:
    If the file is already there, leave it as it is. If it isn't, download it from the [TeamGloomy website](https://teamgloomy.github.io/) and copy it to the `\firmware` folder on the SD card.
    Make sure you download the correct file!
 6. Reinsert the SD card into the slot on the SKR3.
-7. Connect your 3D printer to your computer using a USB cable.
+7. Connect your 3D printer to your computer using an USB cable.
 8. You now need a terminal program to communicate with your printer. You can use any terminal program; Tera Term is a good choice ([Tera Term website](https://teratermproject.github.io/index-en.html)).
 9. Set up a terminal connection to your 3D printer. Test the connection by sending the `M115` command. This should return the version number of your RepRapFirmware installation.
 10. Now send the following command:
