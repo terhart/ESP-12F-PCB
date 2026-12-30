@@ -1,6 +1,6 @@
 # ESP-12X PCB
 
-KiCad design files and Gerber files for the ESP-12X PCB.
+Gerber files for the ESP-12X PCB.
 This repository contains all the files necessary to build your own ESP-12X board for use with the BigTreeTech SKR3 printer control board. The board plugs directly into the WiFi module slot on the SKR3.
 The "SKR3-ESP-12X-WifiBoard-Gerber.zip" file contains the Gerber files you need to order the PCB from JLCPCB.com or another PCB manufacturer.
 Although you only need one board, most PCB manufacturers have a minimum order quantity of five boards. Consider the other four as spares. I have already managed to turn one board into a smoke generator, so having a few spares isn't such a bad idea after all! 
