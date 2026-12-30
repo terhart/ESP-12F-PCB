@@ -68,3 +68,10 @@ Here's how to do that:
     - `K255.255.255.0`: Your subnet mask.
 
 12. Restart your 3D printer and check whether you can access the RepRapFirmware web interface through your browser using the new IP address.
+
+### Disclaimer
+
+This PCB design is provided "AS IS", without any warranty of any kind.
+The author accepts no responsibility for any damage, loss or injury resulting from the use, assembly or modification of this design.
+Use this design entirely at your own risk.
+By downloading or using these files, you accept these conditions.
